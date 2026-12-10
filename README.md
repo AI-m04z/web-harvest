@@ -94,3 +94,7 @@ python3 -m unittest discover -s tests      # 10 tests, no network needed
 E-commerce sellers tracking competitor prices, agencies collecting leads from public directories,
 market researchers, and back-office teams that export from a supplier portal by hand every week. The
 recurring version (a scheduled run plus a weekly Excel file) is the version worth selling.
+
+## Author and license
+
+Written by Moaz Mohamed Mostafa. Released under the MIT license; see [LICENSE](LICENSE).
